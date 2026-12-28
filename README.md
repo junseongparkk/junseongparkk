@@ -4,8 +4,7 @@ Quantitative Policy & AI Governance · Empirical Finance · Deterministic Verifi
 
 I audit and optimize complex regulatory, financial, and public systems using reproducible data pipelines and deterministic verification code.
 
-- B.B.A. in Digital Management, College of Global Business, Korea University (Aug 2026)
-- Incoming Full-Time Project Staff, Anchor Project Group (Shared University Program), Kyungnam University (Jan 2027)
+- Independent researcher · B.B.A. in Digital Management, College of Global Business, Korea University (Aug 2026)
 - Research archive & portfolio: [junseongparkk.github.io](https://junseongparkk.github.io)
 
 ---
