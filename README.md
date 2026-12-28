@@ -27,6 +27,17 @@ I audit and optimize complex regulatory, financial, and public systems using rep
 
 ---
 
+### Credentials
+
+**21 core international credentials (2026)** — [full record](https://junseongparkk.github.io/credentials.html)
+
+- **United Nations System Staff College (UNSSC)** — Applying Integrated Policy Approaches to Accelerate the 2030 Agenda; The Nelson Mandela Online Learning Path for Social Change; Systems Change x Behavioural Science for Climate Action (with UNFCCC)
+- **Asian Development Bank Institute (ADBI)** — Digital Public Infrastructure (DPI): Foundations, Applications, and Future Pathways
+- **United Nations Office on Drugs and Crime (UNODC)** — Introduction into Trade-based Money Laundering
+- **ITU Academy (10), World Bank Group (4), World Trade Organization (1), OECD Academy (1)** — digital badges and certificates of completion listed in the full record
+
+---
+
 ### Principles
 - **Reproducible by default** — every table, metric, and verification check is scripted and auditable.
 - **Honest scope labeling** — prototypes, offline dry-runs, and synthetic benchmarks are explicitly marked.
