@@ -29,11 +29,11 @@ I build open-source audits and verification tools for AI systems: counterfactual
 
 ---
 
-### Standards Work (December 29, 2026)
+### Standards Work (2026)
 
-- **W3C AI Agent Protocol Community Group** · [Participant](https://www.w3.org/groups/cg/agentprotocol/participants) (`Individual CLA commitment`, joined December 29, 2026)
-- **W3C Persistent Human-AI Teams on the Web Community Group** · [Participant](https://www.w3.org/community/hai-teams/participants) (`Individual CLA commitment`, joined December 29, 2026); posted a [proposal to the group's public archive](https://lists.w3.org/Archives/Public/public-hai-teams/2026Dec/0007.html): *a publisher-side reliance record (`tcep.reliance-record/0.1`) linking a review receipt to the publication decision* (references TraceGuard commit `b43af95`)
-- **W3C Agent Conformance and Benchmarking Community Group** · [Participant](https://www.w3.org/community/agent-conformance/participants) (`Individual CLA commitment`, joined December 29, 2026); posted a [proposal to the group's public archive](https://lists.w3.org/Archives/Public/public-agent-conformance/2026Dec/0137.html): *approval-binding conformance fixtures and an admissibility rubric for section 5.4 controls*
+- **W3C AI Agent Protocol Community Group** · [Participant](https://www.w3.org/groups/cg/agentprotocol/participants) (`Individual CLA commitment`, joined 2026)
+- **W3C Persistent Human-AI Teams on the Web Community Group** · [Participant](https://www.w3.org/community/hai-teams/participants) (`Individual CLA commitment`, joined 2026); posted a [proposal to the group's public archive](https://lists.w3.org/Archives/Public/public-hai-teams/2026Dec/0007.html): *a publisher-side reliance record (`tcep.reliance-record/0.1`) linking a review receipt to the publication decision* (references TraceGuard commit `b43af95`)
+- **W3C Agent Conformance and Benchmarking Community Group** · [Participant](https://www.w3.org/community/agent-conformance/participants) (`Individual CLA commitment`, joined 2026); posted a [proposal to the group's public archive](https://lists.w3.org/Archives/Public/public-agent-conformance/2026Dec/0137.html): *approval-binding conformance fixtures and an admissibility rubric for section 5.4 controls*
 
 ---
 
