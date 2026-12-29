@@ -29,13 +29,11 @@ I build open-source audits and verification tools for AI systems: counterfactual
 
 ---
 
-### Standards & Open-Source Work (December 29, 2026)
+### Standards Work (December 29, 2026)
 
-- **W3C AI Agent Protocol Community Group** · [Participant](https://www.w3.org/groups/cg/agentprotocol/) under the Individual CLA (joined December 29, 2026); opened [issue #55](https://github.com/w3c-cg/ai-agent-protocol/issues/55): *Define per-operation approval binding and verifier checks for high-risk actions* (open)
+- **W3C AI Agent Protocol Community Group** · [Participant](https://www.w3.org/groups/cg/agentprotocol/participants) (`Individual CLA commitment`, joined December 29, 2026)
 - **W3C Persistent Human-AI Teams on the Web Community Group** · [Participant](https://www.w3.org/community/hai-teams/participants) (`Individual CLA commitment`, joined December 29, 2026); posted a [proposal to the group's public archive](https://lists.w3.org/Archives/Public/public-hai-teams/2026Dec/0007.html): *a publisher-side reliance record (`tcep.reliance-record/0.1`) linking a review receipt to the publication decision* (references TraceGuard commit `b43af95`)
-- **UK AI Security Institute (control-arena)** · Opened [pull request #1065](https://github.com/UKGovernmentBEIS/control-arena/pull/1065): *fix(serde): give callables a stable identity so task names distinguish them* (open, unmerged)
-- **OpenSSF AI/ML Security Working Group** · Submitted a [technical comment on issue #64](https://github.com/ossf/ai-ml-security/issues/64#issuecomment-8177367869) proposing five approval-lifecycle test cases for the shared action-gate set: first execution, replay, parameter substitution, expiry and withdrawal
-- **OWASP GenAI Security Project** · Commented on [GDSI #175](https://github.com/GenAI-Security-Project/GenAI-Data-Security-Initiative/issues/175#issuecomment-8176600611) and [ACS #529](https://github.com/GenAI-Security-Project/agent-control-standard/issues/529#issuecomment-8176618479): offered an update to GDS02-T1-04 and requested a lead assignment for three concept pages. No pull request opened yet.
+- **W3C Agent Conformance and Benchmarking Community Group** · [Participant](https://www.w3.org/community/agent-conformance/participants) (`Individual CLA commitment`, joined December 29, 2026); posted a [proposal to the group's public archive](https://lists.w3.org/Archives/Public/public-agent-conformance/2026Dec/0137.html): *approval-binding conformance fixtures and an admissibility rubric for section 5.4 controls*
 
 ---
 
