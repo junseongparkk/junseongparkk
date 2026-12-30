@@ -69,8 +69,9 @@ I build open-source audits and verification tools for AI systems: counterfactual
 
 **English**: [EF SET English Certificate](https://cert.efset.org/STu3hE) · C2 Proficient
 
-**41 credentials (2026) · 17 organizations**: eight verified on December 29, 2026 are listed first; the 33 recorded through December 28 are on the [credentials page](https://junseongparkk.github.io/credentials.html).
+**42 credentials (2026) · 17 organizations**: nine verified on December 29 and 30, 2026 are listed first; all 42 are listed in full on the [credentials page](https://junseongparkk.github.io/credentials.html).
 
+- **Oxford Saïd × UNESCO** · AI, Justice, and the Rule of Law (CPD Certified; [certificate](https://certify.sbs.ox.ac.uk/8f0d342c-9814-4367-beb0-8fbd065a9696), December 30, 2026)
 - **Oxford Saïd × UNESCO** · AI and Digital Transformation in Government (CPD Certified; [certificate](https://certify.sbs.ox.ac.uk/f94c1eea-0fb7-4a38-95ca-124df5e40734), December 29, 2026)
 - **UNU × Microsoft × LinkedIn** · Responsible AI in a Global Context (Professional Certificate; completed December 29, 2026)
 - **CITI Program (MIT Affiliates)** · Data or Specimens Only Research (100%; Record ID 81603324; completed December 29, 2026; expires December 29, 2029; [verify](https://www.citiprogram.org/verify/?k5b4156bd-9a74-4a00-b24b-686deae25e09-81603324))
