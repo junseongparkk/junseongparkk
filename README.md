@@ -12,7 +12,7 @@ I build open-source verification tools for AI systems: approval-gated runtime gu
 
 ### Selected Work
 
-- [**TraceGuard**](https://github.com/junseongparkk/traceguard): approval-gated runtime guard for a tool-calling agent. Holds consequential actions for one-time human approval and writes each decision to a SHA-256 hash-chained ledger with an offline replay viewer.
+- [**TraceGuard**](https://github.com/junseongparkk/traceguard) (v0.2.0, [release](https://github.com/junseongparkk/traceguard/releases/tag/v0.2.0)): approval-gated runtime guard for a tool-calling agent. Holds consequential actions for one-time human approval and writes each decision to a SHA-256 hash-chained ledger with an offline replay viewer.
 - [**CiteSeal**](https://github.com/junseongparkk/citeseal): claim-level verification for research answers. Deterministic rules flag unsupported claims, and each answer is sealed into a hash-chained evidence receipt.
 - [**Backcheck**](https://github.com/junseongparkk/backcheck): matches a claim to the exact line of a source page and seals the result into a receipt that verifies in the browser ([live](https://glad-grasshopper-814.convex.site)).
 - [**TwinProof**](https://github.com/junseongparkk/twinproof): counterfactual twin tests and a Decision Receipt for telco credit and retention models, with a fail-closed release gate.
@@ -21,7 +21,7 @@ I build open-source verification tools for AI systems: approval-gated runtime gu
 ### Standards Work
 
 - **W3C Community Groups** (Individual CLA commitment, 2026): AI Agent Protocol; Persistent Human-AI Teams on the Web; Agent Conformance and Benchmarking. Posted a [publisher-side reliance record](https://lists.w3.org/Archives/Public/public-hai-teams/2026Dec/0007.html) (`tcep.reliance-record/0.1`) and [approval-binding conformance fixtures](https://lists.w3.org/Archives/Public/public-agent-conformance/2026Dec/0137.html) for section 5.4 controls to the public archives.
-- **OpenSSF AI/ML Security Working Group 2027 roadmap** ([ossf/ai-ml-security#64](https://github.com/ossf/ai-ml-security/issues/64)): proposed Section 4.5 (approval lifecycle). Two rows I proposed (4.5.2b and 4.5.6) and review edits from the thread are in the current draft ([record](https://github.com/ossf/ai-ml-security/issues/64#issuecomment-8242871230)).
+- **OpenSSF AI/ML Security Working Group 2027 roadmap** ([ossf/ai-ml-security#64](https://github.com/ossf/ai-ml-security/issues/64)): proposed Section 4.5 (approval lifecycle). Two rows I proposed (4.5.2b and 4.5.6) and review edits from the thread are in the current draft ([record](https://github.com/ossf/ai-ml-security/issues/64#issuecomment-8273295538)).
 
 ### Published Record
 
@@ -31,6 +31,7 @@ I build open-source verification tools for AI systems: approval-gated runtime gu
 ### Other Repositories
 
 - [**Ho-Ho-Hold**](https://github.com/junseongparkk/ho-ho-hold): Box inbox agent for Fly.io Sprites that holds every rename and move for one-time human approval and quarantines untrusted files.
+- [**Program Ledger**](https://github.com/junseongparkk/program-ledger): read-only changelog for a Hevy training routine with routine snapshots, deterministic diff, and before/after evidence.
 - [**decisive-lite-prototype**](https://github.com/junseongparkk/decisive-lite-prototype): matched-pair evaluation prototype with deterministic traces and verifier-computed labels.
 - [**shipwright**](https://github.com/junseongparkk/shipwright): deterministic release readiness gate for Jira (Atlassian Forge + Rovo MCP).
 - [**k-election-k-verification**](https://github.com/junseongparkk/k-election-k-verification): recomputing and auditing the 18th and 19th presidential election ballot-sorter archives.
